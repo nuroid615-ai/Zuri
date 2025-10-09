@@ -1,250 +1,300 @@
-# 🚀 Autonomous Penetration Testing System (NAPA)
+# 🤖 Autonomous Penetration Testing System
 
-**The world's most advanced AI-powered autonomous penetration testing platform**
+An intelligent, AI-powered autonomous penetration testing system that understands natural language commands and performs comprehensive security assessments with professional-grade reporting.
 
-## 🌟 Overview
+## 🌟 Features
 
-NAPA (Neural Autonomous Penetration Assessment) is a revolutionary autonomous penetration testing system that combines the knowledge of elite ethical hackers, bug bounty hunters, and penetration testers with the power of 6 specialized AI agents. This system can perform comprehensive security assessments that surpass human capabilities through parallel processing, advanced vulnerability detection, and professional-grade exploit generation.
+### 🎯 Natural Language Interface
+- **Human-like Communication**: Simply tell the system what you want to do
+- **Command Examples**:
+  - `"Hunt youngplatform.com #Hunt"`
+  - `"Scan api.example.com for vulnerabilities"`
+  - `"Test webapp.com for business logic issues"`
+  - `"Train on testsite.com"`
 
-## 🧠 AI Agent Architecture
+### 🔍 Advanced Reconnaissance Engine
+- **Comprehensive Subdomain Enumeration**
+- **JavaScript File Analysis & Endpoint Extraction**
+- **API Endpoint Discovery Through Multiple Sources**
+- **Cloud Asset Enumeration** (AWS, Azure, GCP buckets)
+- **GitHub/GitLab Reconnaissance** for secrets and endpoints
+- **Certificate Transparency Deep Analysis**
+- **Wayback Machine Historical Analysis**
+- **Social Media OSINT Integration**
 
-### The Elite Team of AI Agents
+### 💼 Business Logic Vulnerability Detection
+- **Race Condition Testing Automation**
+- **Workflow Bypass Detection**
+- **Price Manipulation Testing**
+- **Privilege Escalation Chains**
+- **Multi-step Business Process Analysis**
+- **Payment Flow Vulnerability Testing**
+- **Account Takeover Chain Detection**
 
-1. **🎯 Strategic Commander (Llama-2-70B-Chat)**
-   - Overall strategy and coordination
-   - High-level decision making
-   - Resource allocation and planning
+### ⚡ Advanced Exploitation Techniques
+- **IDOR (Insecure Direct Object Reference) Automation**
+- **Advanced XSS Payloads** (DOM, Stored, Reflected with WAF bypass)
+- **SQL Injection** with advanced techniques (time-based, boolean, union)
+- **SSRF with Cloud Metadata Exploitation**
+- **XXE with Advanced Payloads**
+- **Deserialization Vulnerability Testing**
+- **Template Injection Detection** (SSTI)
+- **CRLF Injection Testing**
+- **Host Header Injection**
+- **HTTP Request Smuggling**
 
-2. **🔍 Reconnaissance Specialist (Mistral-7B-Instruct)**
-   - OSINT and information gathering
-   - Subdomain enumeration
-   - Service discovery and analysis
+### 📱 Mobile & API Security Suite
+- **Comprehensive API Security Testing**
+- **GraphQL and WebSocket Assessment**
+- **JWT Token Analysis & Exploitation**
+- **OAuth Implementation Testing**
+- **Mobile Application Security Framework**
+- **API Documentation Analysis**
 
-3. **🔬 Vulnerability Researcher (DeepSeek-Coder-33B)**
-   - Deep vulnerability analysis
-   - Zero-day discovery
-   - Advanced security assessment
+### 🥷 Advanced Evasion & Detection
+- **WAF Bypass Techniques** and payload encoding
+- **Rate Limiting Evasion** and intelligent throttling
+- **Anti-detection Mechanisms** for stealth scanning
+- **Custom User-Agent Rotation** and proxy chains
+- **Advanced Fuzzing Capabilities** with custom wordlists
+- **Intelligent False Positive Filtering**
 
-4. **💥 Exploit Developer (CodeLlama-34B-Instruct)**
-   - Professional exploit creation
-   - PoC development and verification
-   - Advanced payload generation
+### 🤖 AI Intelligence & Machine Learning
+- **Vulnerability Pattern Recognition**
+- **Automated Vulnerability Chaining** and exploitation paths
+- **Smart Target Prioritization** based on attack surface
+- **AI-powered Payload Generation** and customization
+- **Natural Language Processing** for human-like communication
+- **Machine Learning Integration** for continuous improvement
 
-5. **🛠️ Tool Master (WizardCoder-34B)**
-   - Custom tool creation
-   - Automation and integration
-   - Workflow optimization
+### 📸 Professional Evidence System
+- **Automated Screenshot Capture** with Selenium/Playwright
+- **Video Proof-of-Concept Generation** for complex exploits
+- **Interactive HTML Reports** with embedded evidence
+- **Professional PDF Reports** with executive summaries
+- **HackerOne/Bugcrowd Compatible Report Templates**
+- **Automated CVSS Scoring** and impact assessment
 
-6. **📊 Report Generator (Vicuna-33B)**
-   - Professional report creation
-   - Executive summaries
-   - Technical documentation
-
-## 🎯 Assessment Modes
-
-### 1. Penetration Testing (`#pentest`)
-- Comprehensive security assessment
-- OWASP, PTES, NIST methodologies
-- Executive and technical reporting
-- Risk assessment and remediation
-
-### 2. Bug Bounty Hunting (`#hunt`)
-- Vulnerability discovery focus
-- HackerOne/Bugcrowd style reporting
-- Impact assessment and PoCs
-- Professional disclosure format
-
-### 3. Ethical Hacking (`#hack`)
-- Full security evaluation
-- Attack scenario simulation
-- Business impact analysis
-- Incident response planning
+### 🏢 Enterprise-Grade Features
+- **Multi-target Parallel Processing** for large scope assessments
+- **Continuous Monitoring Mode** for ongoing bug bounty programs
+- **Integration APIs** for external tools and platforms
+- **Custom Methodology Support** for specific program requirements
+- **Legal Compliance Checks** and scope validation
 
 ## 🚀 Quick Start
 
-### 1. Set Target
-Edit the `target` file with your target and mode:
+### Installation
+
+1. **Clone the repository**:
 ```bash
-example.com,api.example.com#pentest
+git clone <repository-url>
+cd Zuri
 ```
 
-### 2. Commit and Push
+2. **Install dependencies**:
 ```bash
-git add target
-git commit -m "Start pentest on example.com"
-git push
+chmod +x scripts/install_tools.sh
+./scripts/install_tools.sh
 ```
 
-### 3. Monitor Progress
-Watch the GitHub Actions workflow execute all phases in parallel:
-- ✅ Reconnaissance
-- ✅ Vulnerability Assessment  
-- ✅ Exploitation
-- ✅ Report Generation
-
-### 4. Get Results
-Find comprehensive reports in the `{target}_report/` directory:
-- 📄 HTML Report (`pentest_report.html`)
-- 📋 PDF Report (`pentest_report.pdf`)
-- 📊 JSON Data (`pentest_report.json`)
-- 📝 Markdown Summary (`pentest_report.md`)
-- 📁 Individual Vulnerability Reports (`vulnerabilities/`)
-
-## 🔥 Advanced Capabilities
-
-### Vulnerability Detection
-- **Web Applications**: SQL Injection, XSS, CSRF, SSRF, XXE, Command Injection
-- **Network Services**: SSH, FTP, HTTP/HTTPS, Database services
-- **SSL/TLS**: Weak ciphers, protocol vulnerabilities, certificate issues
-- **Infrastructure**: Misconfigurations, exposed files, directory listing
-- **Zero-Day Research**: Custom fuzzing, code analysis, protocol testing
-
-### Exploit Generation
-- **Professional Exploits**: Production-ready exploit code
-- **Multiple Languages**: Python, Bash, PowerShell
-- **Payload Variations**: Encoded, obfuscated, WAF bypass
-- **Verification**: Automated exploit testing and validation
-
-### Parallel Processing
-- **6x Speed Improvement**: Simultaneous phase execution
-- **Async Operations**: Non-blocking vulnerability testing
-- **Resource Optimization**: Intelligent task distribution
-- **Scalable Architecture**: Cloud-native design
-
-## 📊 Report Features
-
-### Professional Quality
-- **Executive Summaries**: Business-focused risk assessment
-- **Technical Details**: Comprehensive vulnerability analysis
-- **Visual Elements**: Charts, graphs, risk matrices
-- **Evidence**: Screenshots, logs, proof-of-concepts
-- **Remediation**: Specific fix recommendations
-
-### Multiple Formats
-- **HTML**: Interactive web-based reports
-- **PDF**: Professional presentation format
-- **JSON**: Machine-readable data
-- **Markdown**: Documentation-friendly format
-
-### Individual Vulnerability Reports
-Each vulnerability gets its own detailed report:
-- 📋 Vulnerability details and impact
-- 💻 Custom exploit code
-- 🔍 Proof-of-concept demonstration
-- 🛠️ Remediation guidance
-- 📚 Reference materials
-
-## 🛡️ Security & Ethics
-
-### Responsible Use
-- ✅ Only test systems you own or have permission to test
-- ✅ Follow responsible disclosure practices
-- ✅ Respect rate limits and system resources
-- ✅ Document all testing activities
-
-### Built-in Safeguards
-- 🔒 No destructive operations by default
-- 📝 Comprehensive logging and audit trails
-- ⚡ Rate limiting and throttling
-- 🎯 Scope validation and containment
-
-## 🔧 System Architecture
-
-### Core Components
-```
-├── core/
-│   ├── orchestrator.py          # Main coordination engine
-│   ├── ai_agents.py            # AI agent implementations
-│   ├── vulnerability_engine.py  # Advanced vuln detection
-│   ├── exploit_engine.py       # Exploit generation
-│   └── report_compiler.py      # Report generation
-├── agents/                     # AI agent configurations
-├── templates/                  # Report templates
-├── scripts/                    # Setup and utility scripts
-└── .github/workflows/          # GitHub Actions automation
+3. **Install Python dependencies**:
+```bash
+pip install -r requirements.txt
 ```
 
-### Workflow Execution
-1. **Target Parsing**: Extract targets and mode from file
-2. **Agent Setup**: Initialize 6 specialized AI agents
-3. **Parallel Execution**: Run 4 phases simultaneously
-4. **Result Compilation**: Aggregate findings and generate reports
-5. **Artifact Storage**: Save all results and evidence
+### Basic Usage
 
-## 📈 Performance Metrics
+#### Interactive Mode
+```bash
+python autonomous_pentest_system.py --interactive
+```
 
-### Speed Improvements
-- **Traditional Pentest**: 6-8 hours
-- **NAPA System**: 1-2 hours (6x faster)
-- **Parallel Processing**: 4 simultaneous phases
-- **Async Operations**: Non-blocking I/O
+#### Command Line Mode
+```bash
+# Bug bounty hunt
+python autonomous_pentest_system.py --target "youngplatform.com" --command "Hunt youngplatform.com #Hunt"
 
-### Coverage Enhancement
-- **Vulnerability Types**: 50+ categories
-- **Testing Techniques**: 200+ methods
-- **Payload Variations**: 1000+ combinations
-- **Zero-Day Research**: Advanced fuzzing and analysis
+# Vulnerability scan
+python autonomous_pentest_system.py --target "api.example.com" --command "Scan api.example.com for vulnerabilities"
 
-## 🎓 Learning Resources
+# Training mode
+python autonomous_pentest_system.py --target "testsite.com" --command "Train on testsite.com"
+```
 
-### Understanding the System
-- Review AI agent specializations in `agents/` directory
-- Study vulnerability detection methods in `core/vulnerability_engine.py`
-- Examine exploit templates in `core/exploit_engine.py`
-- Analyze report generation in `core/report_compiler.py`
+#### Direct Target Hunt
+```bash
+python autonomous_pentest_system.py --target youngplatform.com
+```
 
-### Customization
-- Add custom vulnerability signatures
-- Create new exploit templates
-- Modify report formats
-- Extend AI agent capabilities
+## 🎯 Natural Language Commands
+
+The system understands various natural language patterns:
+
+### Bug Bounty Hunting
+- `"Hunt [target] #Hunt"`
+- `"Find vulnerabilities in [target]"`
+- `"Bug bounty hunt on [target]"`
+- `"Security test [target]"`
+- `"Pentest [target]"`
+
+### Reconnaissance
+- `"Scan [target]"`
+- `"Discover [target]"`
+- `"Enumerate [target]"`
+- `"Map [target]"`
+- `"Reconnaissance on [target]"`
+
+### Exploitation
+- `"Exploit [target]"`
+- `"Attack [target]"`
+- `"Compromise [target]"`
+- `"Hack [target]"`
+
+### Reporting
+- `"Generate report for [target]"`
+- `"Create evidence for [target]"`
+- `"Document findings for [target]"`
+
+### Training
+- `"Train on [target]"`
+- `"Learn from [target]"`
+- `"Improve using [target]"`
+
+## 🏗️ System Architecture
+
+```
+┌─────────────────────────────────────────────────────────────┐
+│                 Natural Language Interface                  │
+├─────────────────────────────────────────────────────────────┤
+│                 Command Processing Engine                   │
+├─────────────────────────────────────────────────────────────┤
+│  ┌─────────────────┐  ┌─────────────────┐  ┌──────────────┐ │
+│  │ Reconnaissance  │  │ Business Logic  │  │ Exploitation │ │
+│  │     Engine      │  │     Engine      │  │    Engine    │ │
+│  └─────────────────┘  └─────────────────┘  └──────────────┘ │
+├─────────────────────────────────────────────────────────────┤
+│  ┌─────────────────┐  ┌─────────────────┐  ┌──────────────┐ │
+│  │   Mobile API    │  │    Evasion      │  │      AI      │ │
+│  │     Engine      │  │     Engine      │  │  Intelligence│ │
+│  └─────────────────┘  └─────────────────┘  └──────────────┘ │
+├─────────────────────────────────────────────────────────────┤
+│                 Evidence Capture Engine                     │
+├─────────────────────────────────────────────────────────────┤
+│                 Professional Reporting                      │
+└─────────────────────────────────────────────────────────────┘
+```
+
+## 📊 Output Examples
+
+### Hunt Summary
+```
+🎯 AUTONOMOUS PENETRATION TESTING SYSTEM - HUNT SUMMARY
+================================================================================
+Target: youngplatform.com
+Session ID: scan_youngplatform.com_1704067200
+Start Time: 2024-01-01T00:00:00Z
+End Time: 2024-01-01T02:30:00Z
+Status: completed
+
+📊 VULNERABILITY SUMMARY
+----------------------------------------
+Total Vulnerabilities Found: 23
+Critical Findings: 3
+
+Critical: 3
+High: 7
+Medium: 10
+Low: 3
+
+🔍 CRITICAL FINDINGS
+----------------------------------------
+1. SQL Injection - Critical
+   URL: https://youngplatform.com/api/user/profile
+   Description: SQL injection in user profile endpoint
+
+2. Remote Code Execution - Critical
+   URL: https://youngplatform.com/upload
+   Description: Unrestricted file upload leading to RCE
+
+3. Authentication Bypass - Critical
+   URL: https://youngplatform.com/admin
+   Description: Direct access to admin panel without authentication
+
+💡 RECOMMENDATIONS
+----------------------------------------
+1. 🚨 CRITICAL: 3 critical vulnerabilities found. Immediate remediation required within 24-48 hours.
+2. 📊 Most common vulnerabilities: XSS (5), IDOR (4), SQL Injection (3)
+3. 🔍 Reconnaissance revealed extensive attack surface. Consider attack surface reduction.
+4. 💼 Business logic vulnerabilities found. Review application workflows and validation.
+5. 📱 API security issues detected. Implement comprehensive API security controls.
+
+📦 EVIDENCE PACKAGE
+----------------------------------------
+Package Path: /path/to/evidence_scan_youngplatform.com_1704067200.zip
+Total Files: 47
+Package Size: 15.3 MB
+
+================================================================================
+🎉 HUNT COMPLETED SUCCESSFULLY!
+================================================================================
+```
+
+## 🔧 Configuration
+
+The system uses `config.json` for configuration. Key sections include:
+
+- **Scanning**: Request limits, timeouts, user agents
+- **Reconnaissance**: Enable/disable specific recon techniques
+- **Exploitation**: Configure vulnerability testing modules
+- **Business Logic**: Business logic testing parameters
+- **Evasion**: WAF bypass and stealth techniques
+- **AI Intelligence**: Machine learning and NLP settings
+- **Evidence Capture**: Screenshot, video, and reporting options
+- **Security**: Legal compliance and safety settings
+
+## 🛡️ Security & Legal Considerations
+
+⚠️ **IMPORTANT DISCLAIMER**: This tool is for authorized testing only.
+
+- **Only test systems you own or have explicit permission to test**
+- **Respect scope limitations and rules of engagement**
+- **Follow responsible disclosure practices**
+- **Comply with local laws and regulations**
+- **Use the training mode on your own test environments**
 
 ## 🤝 Contributing
 
-### Development Setup
-1. Clone the repository
-2. Review the architecture documentation
-3. Set up development environment
-4. Run tests and validation
+We welcome contributions! Please see our contributing guidelines for:
 
-### Areas for Contribution
-- 🔍 New vulnerability detection methods
-- 💥 Additional exploit templates
-- 📊 Enhanced reporting features
-- 🤖 AI agent improvements
+- Code style and standards
+- Testing requirements
+- Documentation updates
+- New feature proposals
+- Bug reports and fixes
 
-## 📜 License & Disclaimer
+## 📄 License
 
-### Educational and Authorized Testing Only
-This tool is designed for:
-- ✅ Educational purposes
-- ✅ Authorized penetration testing
-- ✅ Security research
-- ✅ Bug bounty programs
+This project is licensed under the MIT License - see the LICENSE file for details.
 
-### Prohibited Uses
-- ❌ Unauthorized system access
-- ❌ Malicious activities
-- ❌ Illegal penetration testing
-- ❌ System damage or disruption
+## 🙏 Acknowledgments
 
-## 🌟 Why NAPA?
+- OWASP for security testing methodologies
+- ProjectDiscovery for excellent security tools
+- The bug bounty and security research community
+- Open source security tool developers
 
-### Beyond Human Capabilities
-- **No Blind Spots**: AI agents see what humans miss
-- **Perfect Memory**: Never forgets techniques or findings
-- **Infinite Patience**: Tests millions of combinations
-- **24/7 Operation**: Continuous security assessment
-- **Consistent Quality**: Every test follows best practices
+## 📞 Support
 
-### Professional Grade
-- **Industry Standards**: OWASP, PTES, NIST compliance
-- **Enterprise Ready**: Scalable and reliable
-- **Comprehensive Coverage**: All vulnerability categories
-- **Professional Reports**: Executive and technical formats
+For support, questions, or feature requests:
+
+- Create an issue on GitHub
+- Join our Discord community
+- Check the documentation wiki
+- Review the FAQ section
 
 ---
 
-**🚀 Experience the future of autonomous penetration testing with NAPA!**
+**Made with ❤️ by the Autonomous Security Research Team**
 
-*Built with ❤️ by the OpenHands AI Security Team*
+*"Empowering security professionals with intelligent automation"*
