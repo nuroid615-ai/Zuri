@@ -1,0 +1,20 @@
+# 🎯 Automated Bug Bounty Hunt Targets
+# 
+# Instructions:
+# 1. Add your target domain on a new line (e.g., example.com)
+# 2. Commit and push the changes to trigger automated hunt
+# 3. The system will automatically perform comprehensive bug bounty hunting
+# 4. Professional reports will be generated in the reports/ folder
+# 
+# Format: domain.com (without http/https)
+# Example: youngplatform.com
+#
+# ⚠️  IMPORTANT: Only add targets you have explicit permission to test!
+# ⚠️  This system performs active security testing and vulnerability exploitation
+# ⚠️  Ensure you have proper authorization before adding any target
+#
+# Last target added will be processed first
+# Use # for comments (lines starting with # are ignored)
+
+# Add your target below this line:
+Youngplatform.com
